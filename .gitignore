@@ -1,0 +1,12 @@
+bin/
+obj/
+.vs/
+.vscode/
+.agents/
+.codex/
+node_modules/
+dist/
+.pnpm-store/
+.env
+.env.local
+postgres-data/
